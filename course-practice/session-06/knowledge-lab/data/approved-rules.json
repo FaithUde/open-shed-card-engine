@@ -1,0 +1,34 @@
+[
+  {
+    "id": "players",
+    "guideVersion": "open-shed-rules-guide-v1",
+    "rulesVersion": "merciless-baseline-v1",
+    "text": "Open Shed supports two to six players.",
+    "upstream": "lib/game/rules-guide.ts: facts",
+    "upstreamCommit": "f20a5c15bfb2b1aa943f61f8b17bcbd27f185c40"
+  },
+  {
+    "id": "turn",
+    "guideVersion": "open-shed-rules-guide-v1",
+    "rulesVersion": "merciless-baseline-v1",
+    "text": "A recommendation must use the playable card identifiers supplied by the deterministic game engine.",
+    "upstream": "lib/game/projection.ts: legalActionsFor",
+    "upstreamCommit": "f20a5c15bfb2b1aa943f61f8b17bcbd27f185c40"
+  },
+  {
+    "id": "stacking",
+    "guideVersion": "open-shed-rules-guide-v1",
+    "rulesVersion": "merciless-baseline-v1",
+    "text": "A stacked Draw card must meet or exceed the last Draw card value, not the accumulated penalty total.",
+    "upstream": "lib/game/rules-guide.ts: stacking",
+    "upstreamCommit": "f20a5c15bfb2b1aa943f61f8b17bcbd27f185c40"
+  },
+  {
+    "id": "scoring",
+    "guideVersion": "open-shed-rules-guide-v1",
+    "rulesVersion": "merciless-baseline-v1",
+    "text": "Round wins are enabled; the optional 1,000-point scoring method is disabled in the pinned guide.",
+    "upstream": "lib/game/rules-guide.ts: scoringModes",
+    "upstreamCommit": "f20a5c15bfb2b1aa943f61f8b17bcbd27f185c40"
+  }
+]

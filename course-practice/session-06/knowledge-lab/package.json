@@ -1,0 +1,14 @@
+{
+  "name": "open-shed-course-session-06-knowledge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.14.0" },
+  "scripts": {
+    "check:setup": "node scripts/check-setup.mjs",
+    "test": "node --test test/source-policy.test.mjs practice/ground-answer.test.mjs",
+    "test:core": "node --test test/source-policy.test.mjs",
+    "test:practice": "node --test practice/ground-answer.test.mjs",
+    "demo": "node demo.mjs"
+  }
+}

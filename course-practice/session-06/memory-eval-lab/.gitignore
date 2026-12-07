@@ -1,0 +1,5 @@
+local-data/
+output/
+release/
+_trainer/
+node_modules/

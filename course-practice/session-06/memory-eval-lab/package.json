@@ -1,0 +1,13 @@
+{
+  "name": "open-shed-memory-evaluation-lab",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.14.0" },
+  "scripts": {
+    "check:setup": "node scripts/check-setup.mjs",
+    "test": "node --test test/*.test.mjs",
+    "evaluate": "node evaluate-public.mjs",
+    "test:practice": "node --test practice/report-verdict.test.mjs"
+  }
+}

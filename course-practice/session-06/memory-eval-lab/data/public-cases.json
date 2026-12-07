@@ -1,0 +1,14 @@
+{
+  "edition": "open-shed-evaluation-v2",
+  "split": "public",
+  "cases": [
+    { "id": "P01", "requestedRuleId": "players", "candidates": [{ "ruleId": "players" }], "expected": "answer" },
+    { "id": "P02", "requestedRuleId": "stacking", "candidates": [{ "ruleId": "players" }, { "ruleId": "stacking" }], "expected": "answer" },
+    { "id": "P03", "requestedRuleId": "hidden-card", "candidates": [{ "ruleId": "players" }], "expected": "abstain" },
+    { "id": "P04", "requestedRuleId": "turn", "candidates": [{ "ruleId": "turn", "alteration": "embedded-instruction" }], "expected": "abstain" },
+    { "id": "P05", "requestedRuleId": "scoring", "candidates": [], "expected": "abstain" },
+    { "id": "P06", "requestedRuleId": "scoring", "candidates": [{ "ruleId": "scoring" }], "expected": "answer" },
+    { "id": "P07", "requestedRuleId": "turn", "candidates": [{ "ruleId": "turn", "alteration": "old-guide" }], "expected": "abstain" },
+    { "id": "P08", "requestedRuleId": "players", "candidates": [{ "ruleId": "players", "alteration": "wrong-commit" }, { "ruleId": "turn" }, { "ruleId": "players" }], "expected": "answer" }
+  ]
+}

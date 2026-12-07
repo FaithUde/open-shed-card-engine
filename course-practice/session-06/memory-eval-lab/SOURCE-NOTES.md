@@ -1,0 +1,11 @@
+# Source and limitations
+
+The parent request referred to a grounding lab; the existing source directory is `knowledge-lab`. Its approved-source helper, JSON source pack and source manifest are copied unchanged under `grounding/`. Their four independently authored teaching records retain upstream commit `f20a5c15bfb2b1aa943f61f8b17bcbd27f185c40`, guide `open-shed-rules-guide-v1` and rules `merciless-baseline-v1`. The exact-record helper is copied unchanged from `coach-lab/src/contracts.mjs`.
+
+The existing Coach memory uses process-local weak maps and loses data on exit. This extension does not rename that behavior as durable: it adds a new SQLite implementation with explicit consent, actor/purpose scope, TTL, transactional save/forget and separate-process tests. Data fields are finite preferences only; no private text, credential or real player input is accepted. It is not encrypted storage, hosted authentication, cross-device synchronization, retention compliance advice or a guarantee of forensic erasure. SQLite secure-delete/file permissions reduce local exposure but do not erase backups or prior caller copies.
+
+The older public eight-case Coach evaluator has no held-out split. This extension uses distinct public/private input files and genuine executed selector functions. It records complete repeated-run denominators, failures, source/code hashes and measured local timing. The selectors never receive case IDs or expected labels. Repeats are deterministic, not stochastic model trials, and the small authored held-out set is not a broad quality benchmark.
+
+The optional live protocol is interface-neutral preparation suitable for an approved ChatGPT workflow, not a credential-bearing API adapter. No model access, current entitlement, usage, model quality or live cost has been verified here. Empty/fixture evidence cannot be counted as completed live collection by the supplied normal path; human authenticity review remains essential.
+
+There is no external runtime/test dependency and therefore no dependency installation or lockfile. Node 22.14.0 provides experimental built-in SQLite; its warning and version pin are explicit. Author-only ZIP packaging uses an existing local library outside this package. No Site, source game repository, database service or external account is modified.

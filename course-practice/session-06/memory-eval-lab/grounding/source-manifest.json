@@ -1,0 +1,31 @@
+{
+  "edition": "open-shed-session-06-knowledge-v1",
+  "mode": "offline_deterministic_retrieval_fixture",
+  "upstreamCommit": "f20a5c15bfb2b1aa943f61f8b17bcbd27f185c40",
+  "guideVersion": "open-shed-rules-guide-v1",
+  "rulesVersion": "merciless-baseline-v1",
+  "approvedRulesFile": "data/approved-rules.json",
+  "approvedRulesSha256": "006d65c90b21621512481118e99e63b22a01835a8244c1951ab40e6deb20b50a",
+  "recordIds": [
+    "players",
+    "turn",
+    "stacking",
+    "scoring"
+  ],
+  "lineage": [
+    {
+      "path": "course-production/open-shed-v1/mcp-lab/src/rules.mjs",
+      "sha256": "902027f8ac29a490446c9e99013344d10c8bd246a05adae60e367ad7a4240530"
+    },
+    {
+      "path": "course-production/open-shed-v1/coach-lab/src/fixtures.mjs",
+      "sha256": "1865aa826ef5ef9c5d65b74be827e7eb3c4fd28c1bd3a4893ae1d1687e175def"
+    },
+    {
+      "path": "course-production/open-shed-v1/session-content.json",
+      "sha256": "e6678ae49df03d62c552d448207bb03efbc6c49da9aec3f0cdd23ae89f613687"
+    }
+  ],
+  "sourceScope": "Exact six-field records copied from mcp-lab/src/rules.mjs. Their text, versions and upstream labels originate in coach-lab/src/fixtures.mjs; MCP added the recorded upstream commit. No rule wording was changed.",
+  "verificationScope": "This package reuses the previously pinned teaching records; it does not re-verify current upstream game behavior or the complete rules registry."
+}
