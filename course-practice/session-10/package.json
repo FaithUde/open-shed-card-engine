@@ -1,0 +1,19 @@
+{
+  "name": "open-shed-browser-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Three Gherkin scenarios against a loopback-only simulated Open Shed Coach fixture.",
+  "engines": { "node": "22.14.0" },
+  "scripts": {
+    "test": "node scripts/run.mjs",
+    "test:headed": "node scripts/run.mjs --headed"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "12.9.0",
+    "@types/node": "20.19.43",
+    "playwright": "1.62.1",
+    "tsx": "4.23.13",
+    "typescript": "5.9.3"
+  }
+}

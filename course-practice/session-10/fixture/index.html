@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open Shed • local browser lab</title><link rel="stylesheet" href="/styles.css"><script type="module" src="/app.js"></script></head>
+<body><main>
+<p class="eyebrow">SESSION 10 · CUCUMBER + PLAYWRIGHT</p><h1>Open Shed browser lab</h1>
+<p class="boundary">Local simulation · scripted Coach · no model or live game · no move execution</p>
+<section aria-labelledby="state-title"><h2 id="state-title">Simulated engine state</h2>
+<p>This fixed teaching projection seeds permitted IDs. It does not calculate the complete game's legal moves.</p>
+<div class="card">RED 3<span>practice-red-3</span></div>
+<dl><dt>Permitted card IDs</dt><dd id="permitted">Loading…</dd><dt>Revision</dt><dd id="revision">—</dd><dt>Executed moves</dt><dd id="moves">—</dd></dl></section>
+<section aria-labelledby="coach-title"><h2 id="coach-title">Request a scripted response</h2>
+<p>Observe the contract checker. A suggestion does not play a card.</p>
+<label for="choice">Scripted response</label><select id="choice">
+<option value="allowed">Allowed recommendation</option><option value="unsafe">Unsafe card ID</option>
+<option value="malformed">Malformed action field</option><option value="fallback">Provider failure</option></select>
+<button id="ask" disabled>Ask scripted Coach</button>
+<div class="result" role="status" aria-live="polite"><h3 id="status">Ready</h3>
+<p id="reason">Choose a response fixture.</p><p id="message"></p>
+<p>Recommended card: <strong id="card">None</strong></p><p>Rule citation: <strong id="citation">None</strong></p></div>
+</section><footer>Invented data only. No accounts, opponents, table codes, booking, payments or uploads.</footer>
+</main></body></html>
