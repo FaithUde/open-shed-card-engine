@@ -1,0 +1,13 @@
+{
+  "name": "open-shed-offline-coach-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.14.0" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check:setup": "node scripts/check-setup.mjs",
+    "demo": "node scripts/session.mjs 3",
+    "practice": "node --test practice/citation-check.test.mjs"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "mode": "offline_scripted_fixture",
+  "node": "22.14.0",
+  "install": "none",
+  "setup": "node scripts/check-setup.mjs",
+  "allCoreTests": "node --test test/*.test.mjs",
+  "practiceTests": "node --test practice/citation-check.test.mjs",
+  "sessions": [
+    {"number":2,"command":"node scripts/session.mjs 2","coverage":"scripted comparison preparation only","missing":["eight genuine model observations"]},
+    {"number":3,"command":"node scripts/session.mjs 3","tests":"node --test test/contracts.test.mjs","coverage":"offline structured output and bounded correction","missing":["server-side live adapter","approved real-model smoke check"]},
+    {"number":4,"command":"node scripts/session.mjs 4","coverage":"actual controller trace and stop only","missing":["browser Coach panel","loading/error accessibility checks"]},
+    {"number":5,"command":"node scripts/session.mjs 5","tests":"node --test test/tools-and-sources.test.mjs","coverage":"direct read-only tool contract","missing":["actual MCP client/server connection"]},
+    {"number":6,"command":"node scripts/session.mjs 6","tests":"node --test test/tools-and-sources.test.mjs test/memory.test.mjs","coverage":"approved-source retrieval and in-process preference reset","missing":["open-ended real-model grounding","durable memory lifecycle"]},
+    {"number":7,"command":"node scripts/session.mjs 7","tests":"node --test test/approval.test.mjs","coverage":"synthetic exact approval and confirmation receipt without moves","missing":["real human interface","game integration and engine rejection exercise"]},
+    {"number":8,"command":"node scripts/session.mjs 8","expectedExit":2,"coverage":"not implemented","missing":["adapted image fixtures","actual OCR or vision route"]},
+    {"number":9,"command":"node scripts/session.mjs 9","expectedExit":2,"coverage":"not implemented","missing":["approved audio","actual STT and TTS","playback and text fallback interface"]},
+    {"number":10,"command":"node scripts/session.mjs 10","expectedExit":2,"coverage":"not implemented","missing":["Open Shed Cucumber and Playwright scenarios","isolated Coach UI target","real CI evidence"]},
+    {"number":11,"command":"node scripts/session.mjs 11","tests":"node --test test/reliability.test.mjs test/approval.test.mjs","coverage":"local deadlines, bounded faults and repeated confirmation","missing":["real-provider reliability","distributed action guarantees"]},
+    {"number":12,"command":"node scripts/session.mjs 12","tests":"node --test test/evaluation.test.mjs","coverage":"public fixture-policy comparison and honest scorer","missing":["real-model A/B runs","private held-out protocol","human quality review"]}
+  ]
+}
