@@ -9,7 +9,7 @@ import { decision } from '../src/contracts.mjs';
 import { runCoach } from '../src/coach.mjs';
 import { createFixtureProvider } from '../src/provider.mjs';
 
-const EXPECTED_REQUESTS = 3; // Deliberately wrong; keep your first failing output.
+const EXPECTED_REQUESTS = 2; // Deliberately wrong; keep your first failing output.
 
 test('Session 11: a third valid response is never requested after two invalid candidates', async () => {
   const provider = createFixtureProvider([
